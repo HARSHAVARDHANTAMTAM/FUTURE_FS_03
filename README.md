@@ -1,16 +1,44 @@
-# React + Vite
+# Titan Fitness Gym Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Project Overview
+Titan Fitness is a modern gym website designed for a local fitness business. The website helps attract new customers, showcase services, display membership plans, introduce trainers, and provide contact information.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Modern Responsive Design
+- Hero Section
+- About Section
+- Services Section
+- Membership Plans
+- Trainers Section
+- Testimonials
+- Contact Form
+- Smooth Scrolling Navigation
+- Framer Motion Animations
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- Vite
+- CSS3
+- Framer Motion
 
-## Expanding the ESLint configuration
+## Live Demo
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+https://future-fs-03-roan.vercel.app/
+
+## GitHub Repository
+
+https://github.com/HARSHAVARDHANTAMTAM/FUTURE_FS_03
+
+## Business Benefits
+
+- Improves online presence
+- Increases customer engagement
+- Displays gym services professionally
+- Helps generate membership inquiries
+- Builds trust through testimonials
+
+## Author
+
+Harsha Vardhan Tamtam
